@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "432680925102",
+    "project_id": "let-s-do-it-d1d31",
+    "storage_bucket": "let-s-do-it-d1d31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:432680925102:android:3e858c88e9fa1492a5fa3f",
+        "android_client_info": {
+          "package_name": "com.example.to_do_list"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD6UIfrqNWv-fjF--iguWyY7y7QNxHqIw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
